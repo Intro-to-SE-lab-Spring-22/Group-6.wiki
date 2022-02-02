@@ -1,1 +1,23 @@
 # Meeting List
+
+## February 1, 2022
+* Meeting held immediately after regularly scheduled lab times
+* SRS Document Planning
+  - Create Google Doc for easier collaboration
+  - Split SRS Document to ease workload
+    + Section 1: Matthew
+    + Section 2: Christian
+    + Section 3: Addison
+    + Sections 4 & 5: Joshua
+* Update README.md
+  - Add github usernames
+  - Languages: HTML, CSS, JavaScript, PHP
+  - Techniques: MySQL database
+  - Todo: Add description, objective, and features of the project
+* User Stories
+  - Should be similar to section 3 of SRS, might need tweaks
+* Create issues for next sprint to cover requirements of user stories
+  - Assign group members to tasks
+* Next meeting and other group communication
+  - Plan to hold weekly meetings the day of scheduled lab times, roughly 5 to 6 PM
+  - Regular communication through text, email, Microsoft Teams, Google Docs, etc. in between meeting times.
