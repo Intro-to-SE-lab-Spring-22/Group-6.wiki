@@ -21,3 +21,11 @@
 * Next meeting and other group communication
   - Plan to hold weekly meetings the day of scheduled lab times, roughly 5 to 6 PM
   - Regular communication through text, email, Microsoft Teams, Google Docs, etc. in between meeting times.
+## February 8, 2022
+* Meeting held immediately after regularly scheduled lab times
+* SRS Document Planning
+  - Wrap up assigned sections on SRS document
+  - Aim to submit document around 6 PM on Friday
+  - Send and questions in group text chat, can contact TA if needed
+* Communication Methods
+  - Regularly communicate over text or in teams to update team members of progress
