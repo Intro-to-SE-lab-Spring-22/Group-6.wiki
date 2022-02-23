@@ -29,3 +29,8 @@
   - Send and questions in group text chat, can contact TA if needed
 * Communication Methods
   - Regularly communicate over text or in teams to update team members of progress
+## February 15, 2022
+* Meeting held immediately after regularly scheduled lab times
+* MySQL basic diagram created
+  - Drawn on iPad
+* Decided on Heroku hosting platform and LAMP framework
