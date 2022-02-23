@@ -34,3 +34,9 @@
 * MySQL basic diagram created
   - Drawn on iPad
 * Decided on Heroku hosting platform and LAMP framework
+## February, 22, 2022
+* Meeting held immediately after regularly scheduled lab times
+* Initialize database
+* Verify DB login functionality
+* Members learned how to host local Apache and MySQL servers
+* Github tutorial
