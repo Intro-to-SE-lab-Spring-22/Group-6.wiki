@@ -40,3 +40,8 @@
 * Verify DB login functionality
 * Members learned how to host local Apache and MySQL servers
 * Github tutorial
+## March 1, 2022
+* Meeting held immediately after regularly scheduled lab times
+* Create class diagrams - Matthew and Christian
+* Plan web page backend layout
+* Joshua learned more about PHP with help from Addison
