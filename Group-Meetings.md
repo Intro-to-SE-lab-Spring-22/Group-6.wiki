@@ -45,3 +45,9 @@
 * Create class diagrams - Matthew and Christian
 * Plan web page backend layout
 * Joshua learned more about PHP with help from Addison
+## March 8, 2022
+* Meeting held immediately after regularly scheduled lab times
+* Worked on planning for sprint 3
+* Launched website to hosting service
+* Implemented CircleCi
+* Website will automatically update from main branch after pull requests are verified by CI.
