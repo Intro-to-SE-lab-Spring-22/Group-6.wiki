@@ -99,9 +99,9 @@ Acceptance Testing:
 2. Like relationship is removed from the database
 3. Like count display decrements by 1 and like icon is unshaded
 * Adding a comment
-1. User types into the new comment box below a post's display and clicks "Add Comment" button
+1. User types into the new comment box below a post's display and clicks the "Add Comment" button
 2. Comment is added to the database, tied to the related post
-3. New comment is displayed under the related post on the post viewing page
+3. New comment is displayed under the related post on the post-viewing page
 ## Story 5 - Search functionality
 As a user of this web app, I should be able to search for my friends so that I can visit their user pages. I should also be able to search for users that I am not yet friends with so that I may send them a friend request.
 * Feature Type: Core
@@ -109,6 +109,16 @@ As a user of this web app, I should be able to search for my friends so that I c
 * Risk: Low
 * Story Points: 4
 * Task Breakdown:
-1. Add functionality to search database for users
+1. Add functionality to search the database for users
 2. Add functionality to display results of the search
 3. Add functionality to redirect users to a user page when clicking on a search result
+Acceptance Testing:
+* Searching from anywhere except the search page
+1. User clicks on the search text box at top of the screen
+2. User fills the box with a search query
+3. User clicks submit button
+4. Screen displays search results
+* Searching from the search page
+1. User clicks on the search text box at top of the screen
+2. User fills the box with a search query
+3. Search results are displayed on the screen and updated with each new letter as user types.
