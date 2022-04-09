@@ -51,9 +51,18 @@
 * Launched website to hosting service
 * Implemented CircleCi
 * Website will automatically update from the main branch after pull requests are verified by CI.
+## March 22, 2022
+* Meeting held virtually due to weather conditions
+* Discussed current tasks, including researching possible candidates for PHP testing
+* Began laying out implementation of the final requirements
 ## March 29, 2022
 * Meeting held immediately after regularly scheduled lab times
 * Planned the rest of the features that will be included in sprint 3. This includes search functionality, posts, liking, commenting, and the ability to scroll through posts.
 * Planned UI redesign.
 * Assigned unit testing responsibilities to Matthew and Christian.
 * Looked into testing strategies. Suggested are PHPUnit or Cypress.io
+## April 5, 2022
+* Meeting held after regularly scheduled lab times
+* Recapped implemented features after functionality demo
+* Defined tasks for completing testing plan document
+* Planned implementation of testing
