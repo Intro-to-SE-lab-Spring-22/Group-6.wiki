@@ -88,6 +88,20 @@ As a user of this web app, I should be able to interact with my friends' posts. 
 1. Add functionality to like/unlike posts
 2. Add functionality to comment on a post and store comment in the database
 3. Add functionality to like a comment
+
+Acceptance Testing:
+* Liking an unliked post
+1. User clicks on unshaded like button
+2. Like relationship is added to the database
+3. Like count display increments by 1 and like icon is shaded
+* Unliking a liked post
+1. User clicks on shaded like button
+2. Like relationship is removed from the database
+3. Like count display decrements by 1 and like icon is unshaded
+* Adding a comment
+1. User types into the new comment box below a post's display and clicks "Add Comment" button
+2. Comment is added to the database, tied to the related post
+3. New comment is displayed under the related post on the post viewing page
 ## Story 5 - Search functionality
 As a user of this web app, I should be able to search for my friends so that I can visit their user pages. I should also be able to search for users that I am not yet friends with so that I may send them a friend request.
 * Feature Type: Core
