@@ -33,6 +33,20 @@ As a user of this web app, I would like to be able to create posts that I can sh
 * Task Breakdown:
 1. Add functionality to create posts and store them in the database
 2. Add functionality to edit a post and update the entry in the database
+
+Acceptance Testing:
+* Post creation
+1. User clicks on "Compose" button
+2. User is redirected to post creation page
+3. User types content into textbox and clicks "Save" button
+4. Post is saved in the database
+5. User is redirected to post viewing page for newly created post
+* Post editing
+1. User clicks on the edit button on one of their own posts
+2. User is redirected to post editing page
+3. User alters content in the textbox and clicks "Save" button
+4. Post is updated in the database
+5. User is redirected to post viewing page for edited post
 ## Story 3 - Friends
 As a user of this web app, I should be able to find friends who also use the web app and send friend requests to them. I should also be able to receive friend requests from others. When a friend request is accepted, I should be able to interact with my friends' accounts, and likewise for my friends with my account.
 * Feature Type: Core
@@ -43,6 +57,27 @@ As a user of this web app, I should be able to find friends who also use the web
 1. Add functionality to send a friend request
 2. Add functionality to accept friend request and store relationship in database
 3. Add functionality to populate page with posts from friends
+
+Acceptance Testing:
+* Sending friend request
+1. User clicks "Add Friend" on unfriended user's page
+2. Friend request is added to the database
+3. Button on user page is updated to "Cancel Friend Request"
+4. User who received the friend request can accept it by vising the sending user's user page
+* Canceling friend request
+1. User clicks "Cancel Friend Request" on requested friend's page
+2. Friend request is added to the database
+3. Button on user page is updated to "Add Friend"
+4. User who received the friend request can no longer accept the canceled request
+* Accepting friend request
+1. User clicks "Accept Friend Request" on sender's user page
+2. Friendship is added to database
+3. Pending friend request is removed from the database
+4. Buttons on respective user's user pages is changed to "Remove Friend"
+* Remove friend
+1. User clicks "Remove Friend" on friend's user page
+2. Friendship is removed from the database
+3. Button on respective user's user pages is changed to "Add Friend"
 ## Story 4 - Post Interaction
 As a user of this web app, I should be able to interact with my friends' posts. If I have a thought to share about their post, I should be able to leave a comment under their post. If I like a post, I should be able to express that with a like button on the post. 
 * Feature Type: Core
