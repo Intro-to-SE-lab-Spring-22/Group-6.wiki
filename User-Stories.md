@@ -10,6 +10,20 @@ As a user of this web app, I would like to be able to create an account that is 
 2. Add functionality to create a new user
 3. Add functionality to allow a user to log in
 4. Add functionality to allow a user to log out
+
+Acceptance Testing:
+* Account creation
+1. User clicks on "Sign Up" button
+2. User is redirected to account creation page
+3. User fills out input fields and clicks on "Sign Up" button
+4. If all input fields are valid, user is added to database
+* Account login
+1. User enters username and password and clicks on "Log In" button
+2. If username and password are valid, a session is created and user is redirected to their home page
+3. If username or password are not valid, user is not logged in
+* Account logout
+1. User clicks on "Log Out" button
+2. Session is cleared and user is redirected to log in page
 ## Story 2 - Post Management
 As a user of this web app, I would like to be able to create posts that I can share to my timeline. These posts should be able to contain text so that I can share a status. In the event that I want to change something with my post, I should have the option to edit what I have posted.
 * Feature Type: Core
