@@ -31,7 +31,7 @@ As a user of this web app, I should be able to find friends who also use the web
 2. Add functionality to accept friend request and store relationship in database
 3. Add functionality to populate page with posts from friends
 ## Story 4 - Post Interaction
-As a user of this web app, I should be able to interact with my friends' posts. If I have a thought to share about their post, I should be able to leave a comment under their post. If I like a post, I should be able to express that with a like button on the post. If I want their post to appear to my friends, I should be able to share their post so that it appears on the timelines of my friends.
+As a user of this web app, I should be able to interact with my friends' posts. If I have a thought to share about their post, I should be able to leave a comment under their post. If I like a post, I should be able to express that with a like button on the post. 
 * Feature Type: Core
 * Priority: Medium
 * Risk: Medium
@@ -40,7 +40,6 @@ As a user of this web app, I should be able to interact with my friends' posts. 
 1. Add functionality to like/unlike posts
 2. Add functionality to comment on a post and store comment in the database
 3. Add functionality to like a comment
-4. Add functionality to share a friend's post to your own timeline
 ## Story 5 - Search functionality
 As a user of this web app, I should be able to search for my friends so that I can visit their user pages. I should also be able to search for users that I am not yet friends with so that I may send them a friend request.
 * Feature Type: Core
