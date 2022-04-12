@@ -66,7 +66,7 @@
 * Recapped implemented features after functionality demo
 * Defined tasks for completing testing plan document
 * Planned implementation of testing
-## April 5, 2022
+## April 12, 2022
 * Meeting held after regularly scheduled lab times
 * Discussed upcoming presentation
 * Decided new features to implement in next sprint
