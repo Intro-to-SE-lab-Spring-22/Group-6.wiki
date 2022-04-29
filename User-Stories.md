@@ -25,7 +25,7 @@ Acceptance Testing:
 1. User clicks on "Log Out" button
 2. Session is cleared and user is redirected to log in page
 ## Story 2 - Post Management
-As a user of this web app, I would like to be able to create posts that I can share to my timeline. These posts should be able to contain text so that I can share a status. In the event that I want to change something with my post, I should have the option to edit what I have posted.
+As a user of this web app, I would like to be able to create posts that I can share to my timeline. These posts should be able to contain text so that I can share a status. Additionally, I should be able to upload an image alongside the text. In the event that I want to change something with my post, I should have the option to edit what I have posted.
 * Feature Type: Core
 * Priority: High
 * Risk: Medium
@@ -38,13 +38,13 @@ Acceptance Testing:
 * Post creation
 1. User clicks on "Compose" button
 2. User is redirected to post creation page
-3. User types content into textbox and clicks "Save" button
+3. User types content into textbox and, optionally, uploads an image and clicks "Save" button
 4. Post is saved in the database
 5. User is redirected to post viewing page for newly created post
 * Post editing
 1. User clicks on the edit button on one of their own posts
 2. User is redirected to post editing page
-3. User alters content in the textbox and clicks "Save" button
+3. User alters content in the textbox or uploads a new image and clicks "Save" button
 4. Post is updated in the database
 5. User is redirected to post viewing page for edited post
 ## Story 3 - Friends
